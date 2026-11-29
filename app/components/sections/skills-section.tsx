@@ -7,12 +7,12 @@ import { useRef } from "react"
 const skillCategories = [
   {
     title: "Frontend",
-    skills: ["HTML5","CSS3", "Bootstrap","JavaScript", "Framer Motion"],
+    skills: ["HTML5","CSS3", "Taildwind CSS","JavaScript", "Framer Motion", "Reacjs", "NextJs", "Redux-Toolkit"],
     color: "from-primary to-primary/60",
   },
   {
     title: "Backend",
-    skills: ["WordPress", "Elementor", "CMS"],
+    skills: ["WordPress", "Elementor", "CMS", "NodeJs", "ExpressJs", "MongoDb"],
     color: "from-accent to-accent/60",
   },
  
